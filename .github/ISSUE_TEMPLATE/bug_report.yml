@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a bug with the Azure Command Launcher for Java
+labels:
+  - "bug"
+type: Bug
+
+body:
+
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us improve! 🙏 Please answer these questions and provide as much information as possible about your problem.
+
+  - type: textarea
+    id: environment-os
+    attributes:
+      label: "OS"
+      description: "Provide details about your OS version: `cat /etc/os-release`"
+      render: shell
+      placeholder: |
+        NAME="Microsoft Azure Linux"
+        VERSION="3.0.20260401"
+        ID=azurelinux
+        VERSION_ID="3.0"
+        PRETTY_NAME="Microsoft Azure Linux 3.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment-java
+    attributes:
+      label: "Java version"
+      description: "Provide details about your Java version: `java --version`"
+      render: shell
+      placeholder: |
+        openjdk 25.0.2 2026-01-20 LTS
+        OpenJDK Runtime Environment Microsoft-13053558 (build 25.0.2+10-LTS)
+        OpenJDK 64-Bit Server VM Microsoft-13053558 (build 25.0.2+10-LTS, mixed mode, sharing)
+    validations:
+      required: true
+
+  - type: input
+    id: environment-jaz
+    attributes:
+      label: "Azure Command Launcher for Java version"
+      description: "Provide details about your `jaz` version: `JAZ_PRINT_VERSION=1 jaz`"
+      placeholder: |
+        jaz version: 0.0.0-preview+20260421.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-did-you-do
+    attributes:
+      label: "What did you do?"
+      description: "If possible, provide a recipe for reproducing the error."
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: "What did you see happen?"
+      description: >
+        Command invocations and their associated output, functions with their arguments and return results, full stacktraces for panics (upload a file if it is very long), etc.
+        Prefer copying text output over using screenshots.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: "What did you expect to see?"
+      description: >
+        Why is the current result incorrect, and any additional context we may need to understand the issue.
+    validations:
+      required: true
