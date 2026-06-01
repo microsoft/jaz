@@ -3,11 +3,12 @@
 The Azure Command Launcher for Java (`jaz`) is a lightweight utility that simplifies how Java developers run their applications on Azure.
 By intelligently applying JVM options tailored for cloud environments, it reduces configuration overhead and improves resource utilization out of the box.
 
+To learn more on how to obtain the binary and use it, visit the [official documentation](https://learn.microsoft.com/java/jaz/overview).
+
 > [!NOTE]
 > The Azure Command Launcher for Java is now available in **public preview**!
 > Read the [public preview announcement](https://devblogs.microsoft.com/java/announcing-the-public-preview-of-azure-command-launcher-for-java/) for an introduction to this tool and its benefits.
 
-To learn more, visit the [official documentation](https://learn.microsoft.com/java/jaz/overview).
 
 ## Contribute
 
